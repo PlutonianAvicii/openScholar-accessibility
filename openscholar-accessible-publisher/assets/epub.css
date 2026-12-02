@@ -1,0 +1,17 @@
+/* Minimal, reflowable EPUB styles. Relative units only so readers can resize text
+   (WCAG 1.4.4 / 1.4.10); no colours forced so reading-system themes still work. */
+body { line-height: 1.5; margin: 0 1em; }
+h1, h2, h3, h4 { line-height: 1.25; page-break-after: avoid; break-after: avoid; }
+p { margin: 0 0 0.8em; }
+img { max-width: 100%; height: auto; }
+figure { margin: 1em 0; page-break-inside: avoid; break-inside: avoid; }
+figcaption, .caption, p.Caption { font-size: 0.9em; font-style: italic; }
+table { border-collapse: collapse; margin: 1em 0; max-width: 100%; }
+th, td { border: 1px solid currentColor; padding: 0.3em 0.5em; text-align: left; vertical-align: top; }
+th { font-weight: bold; }
+/* No overflow:auto here: a scrollable region without focusable content fails
+   axe "scrollable-region-focusable" (serious) in Ace. */
+math[display="block"] { display: block; margin: 0.8em 0; }
+a { text-decoration: underline; }
+nav#toc ol, nav#landmarks ol, nav#page-list ol { list-style: none; padding-left: 1em; }
+.title-page { text-align: center; }

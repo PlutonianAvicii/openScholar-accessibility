@@ -1,0 +1,15 @@
+{
+  "title": "",
+  "authors": [],
+  "date": "YYYY-MM-DD",
+  "abstract": "Two or three plain-language sentences.",
+  "keywords": [],
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "identifier": "",
+  "publisher": "OpenScholar",
+  "accessibility": {
+    "hazards": ["none"],
+    "summary": ""
+  }
+}
